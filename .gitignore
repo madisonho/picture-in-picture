@@ -1,0 +1,8 @@
+# Videos and work folders a run makes (the skill saves them in <photo folder>/outputs/)
+outputs/
+*_work/
+*.mp4
+*.mov
+__pycache__/
+.DS_Store
+!docs/example.mp4
